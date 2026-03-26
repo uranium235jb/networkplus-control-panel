@@ -1,0 +1,18 @@
+{
+  "plan_id": "NPLUS-4W-SPRINT-2026-03-23",
+  "plan_name": "Network+ 4-Week Sprint",
+  "timezone": "America/Chicago",
+  "start_date": "2026-03-23",
+  "end_date": "2026-04-19",
+  "hours_per_week_assumption": 22,
+  "notes": [
+    "Seeded as a balanced 4-week sprint because no weekly-hour target was specified in the latest turn.",
+    "Must Master sections come first, then Important sections, then all 7 practice tests with review/buffer days.",
+    "Designed for Codex/Supabase import and easy rescheduling."
+  ],
+  "daily_defaults": {
+    "weekday_target_hours": 3.0,
+    "saturday_target_hours": 4.0,
+    "sunday_target_hours": 4.5
+  }
+}

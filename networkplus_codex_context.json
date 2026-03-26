@@ -1,0 +1,426 @@
+{
+  "project_name": "Network+ Codex Control Panel Seed",
+  "user_goal": "Use the uploaded Jason Dion N10-009 course materials and practice tests to build a Codex control panel plus a custom study plan.",
+  "exam": {
+    "name": "CompTIA Network+",
+    "exam_code": "N10-009",
+    "max_questions": 90,
+    "time_limit_minutes": 90,
+    "question_types": [
+      "multiple-choice",
+      "performance-based"
+    ],
+    "recommended_experience": "9-12 months in IT networking field",
+    "domain_weights": [
+      {
+        "domain_code": "1.0",
+        "domain_name": "Networking Concepts",
+        "exam_weight_percent": 23
+      },
+      {
+        "domain_code": "2.0",
+        "domain_name": "Network Implementation",
+        "exam_weight_percent": 20
+      },
+      {
+        "domain_code": "3.0",
+        "domain_name": "Network Operations",
+        "exam_weight_percent": 19
+      },
+      {
+        "domain_code": "4.0",
+        "domain_name": "Network Security",
+        "exam_weight_percent": 14
+      },
+      {
+        "domain_code": "5.0",
+        "domain_name": "Network Troubleshooting",
+        "exam_weight_percent": 24
+      }
+    ],
+    "passing_score_note": "Jason Dion study notes mention a scaled passing score of 720/900."
+  },
+  "uploaded_materials": [
+    "Comptia Network (N10-009) Exam Objectives 2.pdf",
+    "CompTIA Network+ (N10-009) Study Guide 2.pdf",
+    "CompTIA Network+ (N10-009) Study Plan 2.pdf",
+    "Full course outline paste (Sections 1-29)",
+    "Full course practice exam (1 exam)",
+    "6 Practice Exams Set 1 (6 exams)"
+  ],
+  "strategic_takeaways": [
+    "Treat Sections 2-27 as objective-mapped exam content.",
+    "Must Master sections should be completed before Important sections.",
+    "Troubleshooting, networking concepts, and implementation deserve the highest focus because of the exam weights.",
+    "Practice exams should be used after content coverage, and misses should be logged by objective ID."
+  ],
+  "priority_buckets": {
+    "Must Master": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "Important": [
+      6,
+      12,
+      13,
+      19,
+      20,
+      21
+    ],
+    "Skim": [
+      1,
+      28
+    ],
+    "Practice": [
+      29
+    ]
+  },
+  "recommended_study_order": [
+    {
+      "study_order": 1,
+      "section_number": 1,
+      "section_title": "Introduction",
+      "priority_bucket": "Skim",
+      "phase": "Setup"
+    },
+    {
+      "study_order": 2,
+      "section_number": 2,
+      "section_title": "Network Fundamentals",
+      "priority_bucket": "Must Master",
+      "phase": "Foundations"
+    },
+    {
+      "study_order": 3,
+      "section_number": 3,
+      "section_title": "OSI Model",
+      "priority_bucket": "Must Master",
+      "phase": "Foundations"
+    },
+    {
+      "study_order": 4,
+      "section_number": 4,
+      "section_title": "Ports and Protocols",
+      "priority_bucket": "Must Master",
+      "phase": "Foundations"
+    },
+    {
+      "study_order": 5,
+      "section_number": 5,
+      "section_title": "Media and Connectors",
+      "priority_bucket": "Must Master",
+      "phase": "Foundations"
+    },
+    {
+      "study_order": 6,
+      "section_number": 7,
+      "section_title": "Wireless Networks",
+      "priority_bucket": "Must Master",
+      "phase": "Core Implementation"
+    },
+    {
+      "study_order": 7,
+      "section_number": 8,
+      "section_title": "Ethernet Switching",
+      "priority_bucket": "Must Master",
+      "phase": "Core Implementation"
+    },
+    {
+      "study_order": 8,
+      "section_number": 9,
+      "section_title": "IP Addressing",
+      "priority_bucket": "Must Master",
+      "phase": "Core Implementation"
+    },
+    {
+      "study_order": 9,
+      "section_number": 10,
+      "section_title": "Routing",
+      "priority_bucket": "Must Master",
+      "phase": "Core Implementation"
+    },
+    {
+      "study_order": 10,
+      "section_number": 11,
+      "section_title": "Network Services",
+      "priority_bucket": "Must Master",
+      "phase": "Core Implementation"
+    },
+    {
+      "study_order": 11,
+      "section_number": 14,
+      "section_title": "Network Security Fundamentals",
+      "priority_bucket": "Must Master",
+      "phase": "Security & Monitoring"
+    },
+    {
+      "study_order": 12,
+      "section_number": 15,
+      "section_title": "Network Attacks",
+      "priority_bucket": "Must Master",
+      "phase": "Security & Monitoring"
+    },
+    {
+      "study_order": 13,
+      "section_number": 16,
+      "section_title": "Logical Security",
+      "priority_bucket": "Must Master",
+      "phase": "Security & Monitoring"
+    },
+    {
+      "study_order": 14,
+      "section_number": 17,
+      "section_title": "Network Segmentation",
+      "priority_bucket": "Must Master",
+      "phase": "Security & Monitoring"
+    },
+    {
+      "study_order": 15,
+      "section_number": 18,
+      "section_title": "Network Monitoring",
+      "priority_bucket": "Must Master",
+      "phase": "Security & Monitoring"
+    },
+    {
+      "study_order": 16,
+      "section_number": 22,
+      "section_title": "Troubleshooting Methodology",
+      "priority_bucket": "Must Master",
+      "phase": "Troubleshooting"
+    },
+    {
+      "study_order": 17,
+      "section_number": 23,
+      "section_title": "Troubleshooting Tools",
+      "priority_bucket": "Must Master",
+      "phase": "Troubleshooting"
+    },
+    {
+      "study_order": 18,
+      "section_number": 24,
+      "section_title": "Troubleshooting Physical Networks",
+      "priority_bucket": "Must Master",
+      "phase": "Troubleshooting"
+    },
+    {
+      "study_order": 19,
+      "section_number": 25,
+      "section_title": "Troubleshooting Wireless Issues",
+      "priority_bucket": "Must Master",
+      "phase": "Troubleshooting"
+    },
+    {
+      "study_order": 20,
+      "section_number": 26,
+      "section_title": "Troubleshooting Network Services",
+      "priority_bucket": "Must Master",
+      "phase": "Troubleshooting"
+    },
+    {
+      "study_order": 21,
+      "section_number": 27,
+      "section_title": "Troubleshooting Performance Issues",
+      "priority_bucket": "Must Master",
+      "phase": "Troubleshooting"
+    },
+    {
+      "study_order": 22,
+      "section_number": 6,
+      "section_title": "Distribution Systems",
+      "priority_bucket": "Important",
+      "phase": "Supporting Infra & Ops"
+    },
+    {
+      "study_order": 23,
+      "section_number": 12,
+      "section_title": "Wide Area Networks (WANs)",
+      "priority_bucket": "Important",
+      "phase": "Supporting Infra & Ops"
+    },
+    {
+      "study_order": 24,
+      "section_number": 13,
+      "section_title": "Cloud and the Datacenter",
+      "priority_bucket": "Important",
+      "phase": "Supporting Infra & Ops"
+    },
+    {
+      "study_order": 25,
+      "section_number": 19,
+      "section_title": "Orchestration and Automation",
+      "priority_bucket": "Important",
+      "phase": "Supporting Infra & Ops"
+    },
+    {
+      "study_order": 26,
+      "section_number": 20,
+      "section_title": "Documentation and Processes",
+      "priority_bucket": "Important",
+      "phase": "Supporting Infra & Ops"
+    },
+    {
+      "study_order": 27,
+      "section_number": 21,
+      "section_title": "Disaster Recovery",
+      "priority_bucket": "Important",
+      "phase": "Supporting Infra & Ops"
+    },
+    {
+      "study_order": 28,
+      "section_number": 28,
+      "section_title": "Conclusion",
+      "priority_bucket": "Skim",
+      "phase": "Wrap"
+    },
+    {
+      "study_order": 29,
+      "section_number": 29,
+      "section_title": "Practice Exam",
+      "priority_bucket": "Practice",
+      "phase": "Practice"
+    }
+  ],
+  "practice_tests": {
+    "total_tests_available": 7,
+    "breakdown": {
+      "full_course_tests": 1,
+      "practice_set_tests": 6
+    },
+    "tests": [
+      {
+        "test_id": "COURSE-PT1",
+        "source": "Full Course",
+        "test_name": "Practice Test 1: Full-length Practice Exam",
+        "question_count": "Up to 90",
+        "time_limit_minutes": 90,
+        "recommended_stage": "After Sections 2-28",
+        "recommended_use": "First timed baseline after course content",
+        "notes": "This is the single practice exam included in Section 29 of the full course."
+      },
+      {
+        "test_id": "SET1-PT1",
+        "source": "6 Practice Exams Set 1",
+        "test_name": "Practice Test 1: Full-length Practice Exam #1",
+        "question_count": 90,
+        "time_limit_minutes": 90,
+        "recommended_stage": "After course content / review cycles",
+        "recommended_use": "Timed full-length rep; log misses by objective; retake after review",
+        "notes": "Part of the separate 6-exam practice set."
+      },
+      {
+        "test_id": "SET1-PT2",
+        "source": "6 Practice Exams Set 1",
+        "test_name": "Practice Test 2: Full-length Practice Exam #2",
+        "question_count": 90,
+        "time_limit_minutes": 90,
+        "recommended_stage": "After course content / review cycles",
+        "recommended_use": "Timed full-length rep; log misses by objective; retake after review",
+        "notes": "Part of the separate 6-exam practice set."
+      },
+      {
+        "test_id": "SET1-PT3",
+        "source": "6 Practice Exams Set 1",
+        "test_name": "Practice Test 3: Full-length Practice Exam #3",
+        "question_count": 90,
+        "time_limit_minutes": 90,
+        "recommended_stage": "After course content / review cycles",
+        "recommended_use": "Timed full-length rep; log misses by objective; retake after review",
+        "notes": "Part of the separate 6-exam practice set."
+      },
+      {
+        "test_id": "SET1-PT4",
+        "source": "6 Practice Exams Set 1",
+        "test_name": "Practice Test 4: Full-length Practice Exam #4",
+        "question_count": 90,
+        "time_limit_minutes": 90,
+        "recommended_stage": "After course content / review cycles",
+        "recommended_use": "Timed full-length rep; log misses by objective; retake after review",
+        "notes": "Part of the separate 6-exam practice set."
+      },
+      {
+        "test_id": "SET1-PT5",
+        "source": "6 Practice Exams Set 1",
+        "test_name": "Practice Test 5: Full-length Practice Exam #5",
+        "question_count": 90,
+        "time_limit_minutes": 90,
+        "recommended_stage": "After course content / review cycles",
+        "recommended_use": "Timed full-length rep; log misses by objective; retake after review",
+        "notes": "Part of the separate 6-exam practice set."
+      },
+      {
+        "test_id": "SET1-PT6",
+        "source": "6 Practice Exams Set 1",
+        "test_name": "Practice Test 6: Full-length Practice Exam #6",
+        "question_count": 90,
+        "time_limit_minutes": 90,
+        "recommended_stage": "After course content / review cycles",
+        "recommended_use": "Timed full-length rep; log misses by objective; retake after review",
+        "notes": "Part of the separate 6-exam practice set."
+      }
+    ]
+  },
+  "study_method_rules": [
+    "After each section: reread notes, create/update flashcards, and review prior flashcards.",
+    "During practice exams: take them timed, consider a short brain dump, and review incorrect questions plus explanations afterward.",
+    "Build tracking around objective IDs rather than only around section names."
+  ],
+  "codex_control_panel_suggestions": {
+    "main_views": [
+      "Overview",
+      "Sections",
+      "Objectives",
+      "Practice Tests",
+      "Weak Areas",
+      "Flashcards/Notes"
+    ],
+    "core_metrics": [
+      "Sections completed",
+      "Must Master completed",
+      "Average quiz score",
+      "Practice-test average",
+      "Most-missed objectives"
+    ],
+    "status_values": [
+      "Not Started",
+      "In Progress",
+      "Done",
+      "Needs Review"
+    ],
+    "suggested_entities": [
+      {
+        "entity": "section",
+        "fields": "section_number, section_title, priority_bucket, study_order, phase, objective_ids, status, last_reviewed, quiz_score, notes"
+      },
+      {
+        "entity": "practice_test",
+        "fields": "test_id, source, test_name, date_taken, score_percent, time_used_minutes, weak_objectives, retake_due"
+      },
+      {
+        "entity": "objective",
+        "fields": "objective_id, domain, status, misses_count, confidence, last_seen"
+      },
+      {
+        "entity": "flashcard_set",
+        "fields": "topic, source_section, card_count, last_reviewed, confidence"
+      }
+    ]
+  }
+}
