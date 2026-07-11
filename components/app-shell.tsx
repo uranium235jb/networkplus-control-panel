@@ -1,10 +1,19 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { BarChart3, CalendarDays, ClipboardList, Flag, LayoutDashboard, Settings } from "lucide-react";
+import {
+  BarChart3,
+  CalendarDays,
+  ClipboardList,
+  Flag,
+  LayoutDashboard,
+  Orbit,
+  Settings
+} from "lucide-react";
 
 import { cn } from "@/lib/utils";
 
 const navItems = [
+  { href: "/", label: "Home", icon: Orbit },
   { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
   { href: "/sections", label: "Sections", icon: ClipboardList },
   { href: "/study-plan", label: "Study Plan", icon: CalendarDays },
@@ -40,7 +49,7 @@ export function AppShell({
 
           <nav className="space-y-1">
             {navItems.map((item) => {
-              const active = pathname.startsWith(item.href);
+              const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
               const Icon = item.icon;
 
               return (

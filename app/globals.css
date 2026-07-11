@@ -52,3 +52,52 @@ a {
   background: rgba(71, 85, 105, 0.35);
   border-radius: 999px;
 }
+
+.mission-hero {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(34, 211, 238, 0.26), transparent 28%),
+    radial-gradient(circle at 80% 10%, rgba(251, 191, 36, 0.2), transparent 24%),
+    linear-gradient(135deg, rgba(2, 6, 23, 0.96), rgba(15, 23, 42, 0.92) 52%, rgba(8, 47, 73, 0.88));
+}
+
+.mission-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9), transparent);
+}
+
+.mission-orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(12px);
+  animation: float-orb 12s ease-in-out infinite;
+}
+
+.mission-orb-cyan {
+  top: 8%;
+  right: 10%;
+  height: 180px;
+  width: 180px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.4), rgba(34, 211, 238, 0));
+}
+
+.mission-orb-amber {
+  bottom: 0;
+  left: 8%;
+  height: 220px;
+  width: 220px;
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.3), rgba(251, 191, 36, 0));
+  animation-delay: -4s;
+}
+
+@keyframes float-orb {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) scale(1.04);
+  }
+}
